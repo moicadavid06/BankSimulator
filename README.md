@@ -37,13 +37,16 @@ Admin view: Click “View Accounts” to see all accounts and their balances.
 
 
 **Project Structure**:
-BankSimulator/
-│
-├─ Form1.cs                # Main dashboard with client/admin options
-├─ Form1.Designer.cs       # Dashboard UI layout
-├─ FormCreareCont.cs       # Account creation form
-├─ FormCreareCont.Designer.cs
-├─ FormClient.cs           # Client login and banking operations
-├─ FormClient.Designer.cs
-├─ BankSimulator.csproj    # Project file
-└─ README.md               # Project description
+Form1.cs – Main dashboard containing buttons for creating accounts, client login, and admin view.
+
+FormCreareCont.cs – Form for creating new client accounts.
+
+FormClient.cs – Client interface for login and banking operations.
+
+FormClient.Designer.cs & FormCreareCont.Designer.cs – UI layout code for the corresponding forms.
+
+Banca class – Handles account storage, login, and transfer logic.
+
+Cont class – Represents a client account, storing username, password, balance, and transaction history.
+
+Tranzactie class – Represents individual transactions (deposit, withdrawal, transfer).
