@@ -5,19 +5,8 @@ Bank Simulator is a simple banking application built with C# Windows Forms. It a
 
 
 **Features**:
-Client Side
-Create Account: Users can register a new account by providing a username, password, and initial deposit.
-Login: Users can login with their username and password.
-Banking Operations (after successful login):
-Deposit: Add funds to the account.
-Withdraw: Remove funds from the account, with validation for insufficient funds.
-Transfer: Transfer money to another account using the destination account number.
-Admin Side
-View Accounts: Admin can see all accounts in a DataGridView.
-Visual Feedback: Account balances are color-coded:
-Red for balances below 100
-Yellow for balances between 100 and 1000
-Green for balances above 1000
+
+The Bank Simulator provides an easy-to-use interface for both clients and administrators. Clients can create an account by entering a username, password, and initial deposit, and then log in to perform essential banking operations such as depositing funds, withdrawing money with balance checks, and transferring money to other accounts using their account numbers. Administrators can view all client accounts in a DataGridView, including account numbers, usernames, and balances, with visual cues that highlight account status: red for balances below 100, yellow for balances between 100 and 1000, and green for balances above 1000, allowing quick and clear monitoring of all accounts.
 
 
 **Technologies Used**:
@@ -29,14 +18,20 @@ Visual Studio
 
 **Usage**:
 Open the project in Visual Studio.
+
 Run the application. The main dashboard (Form1) will appear.
+
 Create a new account by clicking “Create Account”. Fill in username, password, and initial deposit.
+
 Login as a client by clicking “Login”. Enter your username and password.
+
 Perform banking operations: deposit, withdraw, or transfer funds to another account.
+
 Admin view: Click “View Accounts” to see all accounts and their balances.
 
 
 **Project Structure**:
+
 Form1.cs – Main dashboard containing buttons for creating accounts, client login, and admin view.
 
 FormCreareCont.cs – Form for creating new client accounts.
