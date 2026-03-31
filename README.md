@@ -18,3 +18,29 @@ Visual Feedback: Account balances are color-coded:
 Red for balances below 100
 Yellow for balances between 100 and 1000
 Green for balances above 1000
+
+
+Technologies Used
+C#
+.NET Framework / Windows Forms
+Visual Studio
+
+
+
+Usage
+Open the project in Visual Studio.
+Run the application. The main dashboard (Form1) will appear.
+Create a new account by clicking “Create Account”. Fill in username, password, and initial deposit.
+Login as a client by clicking “Login”. Enter your username and password.
+Perform banking operations: deposit, withdraw, or transfer funds to another account.
+Admin view: Click “View Accounts” to see all accounts and their balances.
+
+
+Project Structure
+Form1.cs – Main dashboard containing buttons for creating accounts, client login, and admin view.
+FormCreareCont.cs – Form for creating new client accounts.
+FormClient.cs – Client interface for login and banking operations.
+FormClient.Designer.cs & FormCreareCont.Designer.cs – UI layout code for the corresponding forms.
+Banca class – Handles account storage, login, and transfer logic.
+Cont class – Represents a client account, storing username, password, balance, and transaction history.
+Tranzactie class – Represents individual transactions (deposit, withdrawal, transfer).
